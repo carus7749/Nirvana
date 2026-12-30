@@ -1,0 +1,16 @@
+data/
+private/
+__pycache__/
+.DS_Store
+.venv-search/
+
+.env*
+*.zip
+*.onnx
+*.npy
+*.log
+lab/
+README.local.md
+audit.txt
+HANDOFF.md
+.venv*/
